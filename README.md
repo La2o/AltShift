@@ -38,6 +38,7 @@
 | If you use | Try | What you can do | Get it |
 | --- | --- | --- | --- |
 | Microsoft Photos | **[PicView](https://github.com/Ruben2776/PicView)** | Browse images inside ZIP archives and comic books in CBZ or CBR format. | [Releases](https://github.com/Ruben2776/PicView/releases/latest) |
+| Snagit or ShareX | **[Jiffshot](https://github.com/Devolutions/jiffshot)** | Capture a scrolling page, add arrows and labels, and save an editable copy for later revisions. | [Releases](https://github.com/Devolutions/jiffshot/releases/latest) |
 | Loom | **[Cap](https://github.com/CapSoftware/Cap)** | Record a walkthrough, edit it locally and share a link for comments. | [Download](https://cap.so/download) |
 | Bandicut | **[LosslessCut](https://github.com/mifi/lossless-cut)** | Trim a long recording or join compatible clips without re-encoding them. | [Releases](https://github.com/mifi/lossless-cut/releases/latest) |
 
@@ -48,7 +49,7 @@
 | Wispr Flow | **[Handy](https://github.com/cjpais/Handy)** | Press a shortcut to dictate into a text field with speech recognition running on your computer. | [Releases](https://github.com/cjpais/Handy/releases/latest) |
 | YNAB | **[Actual Budget](https://github.com/actualbudget/actual)** | Keep a budget on your computer and optionally run your own sync server. | [Download](https://actualbudget.org/download/) |
 
-**Desktop support** · All twelve run on Windows. Files, Argus and PowerToys ZoomIt are Windows-only. PicView also runs on macOS. The other eight support Windows, macOS and Linux.
+**Desktop support** · All thirteen run on Windows. Files, Argus and PowerToys ZoomIt are Windows-only. PicView also runs on macOS. The other nine support Windows, macOS and Linux.
 
 **Mobile** · MDM and RustDesk offer Android apps. QuarkFold has an Android preview.
 
@@ -83,6 +84,10 @@ On macOS, Handy used to launch two scripts that took about 140 ms each. On suppo
 ### PicView · Scrolling through a gallery
 
 A profiler traced a three-second freeze to thumbnail extraction and motion photo detection. PicView moved both jobs to background threads so the interface can keep responding. [Investigation and fix with Claude](https://github.com/Ruben2776/PicView/commit/0a8941cba71b9663bdad56e1e9636fd66001dbb0)
+
+### Jiffshot · Less memory while waiting for a screenshot
+
+Jiffshot now waits until you need the capture window or editor to load it. In the team’s Windows background startup test, the app’s private memory fell from **150.4 MB to 38.3 MB** before any screenshots were taken. [Measurements and changes co-authored with GitHub Copilot](https://github.com/Devolutions/jiffshot/commit/0cc7270dec420ffe097f66fd0d9175291c987f12)
 
 ### Cap · Opening a long recording
 
@@ -121,6 +126,7 @@ GitHub commit counts for each repository’s default branch over the same 30 day
 | OpenLogi | 61 | [View commits](https://github.com/AprilNEA/OpenLogi/commits/master/?since=2026-11-16&until=2026-12-15) |
 | PowerToys (whole suite) | 173 | [View commits](https://github.com/microsoft/PowerToys/commits/main/?since=2026-11-16&until=2026-12-15) |
 | PicView | 494 | [View commits](https://github.com/Ruben2776/PicView/commits/dev/?since=2026-11-16&until=2026-12-15) |
+| Jiffshot | 60 | [View commits](https://github.com/Devolutions/jiffshot/commits/master/?since=2026-11-16&until=2026-12-15) |
 | Cap | 6,137 | [View commits](https://github.com/CapSoftware/Cap/commits/main/?since=2026-11-16&until=2026-12-15) |
 | LosslessCut | 72 | [View commits](https://github.com/mifi/lossless-cut/commits/master/?since=2026-11-16&until=2026-12-15) |
 | Handy | 24 | [View commits](https://github.com/cjpais/Handy/commits/main/?since=2026-11-16&until=2026-12-15) |
