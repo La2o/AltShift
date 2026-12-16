@@ -9,7 +9,8 @@
   <a href="#find-an-alternative">Find an alternative</a> &nbsp;·&nbsp;
   <a href="#inside-the-improvements">Inside the improvements</a> &nbsp;·&nbsp;
   <a href="#development-activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#suggest-a-project">Suggest a project</a>
+  <a href="#suggest-a-project">Suggest a project</a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/ygsnaffy">☕ Support on Ko-fi</a>
 </p>
 
 ## Find an alternative
